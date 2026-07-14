@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disaster Weather Alert Dashboard</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+<h1>🌍 Disaster Weather Alert Dashboard</h1>
+<p>Stay Safe • Stay Updated</p>
+</header>
+
+<div class="container">
+
+<div class="card weather">
+<h2>🌤 Weather Updates</h2>
+
+<input type="text" id="city" placeholder="Enter City">
+
+<button onclick="getWeather()">Get Weather</button>
+
+<div id="weatherResult"></div>
+</div>
+
+<div class="card alert">
+<h2>🌧 Rain Alert</h2>
+<p id="rainAlert">No Heavy Rain Expected</p>
+</div>
+
+<div class="card cyclone">
+<h2>🌪 Cyclone Information</h2>
+<p id="cycloneInfo">
+No Cyclone Warning.
+</p>
+</div>
+
+<div class="card tips">
+<h2>🛡 Safety Tips</h2>
+
+<ul>
+<li>Carry Emergency Kit</li>
+<li>Stay Indoors During Storm</li>
+<li>Follow Government Alerts</li>
+<li>Avoid Flooded Roads</li>
+<li>Keep Mobile Charged</li>
+</ul>
+
+</div>
+
+<div class="card contacts">
+<h2>📞 Emergency Contacts</h2>
+
+<ul>
+<li>Police : 100</li>
+<li>Fire : 101</li>
+<li>Ambulance : 108</li>
+<li>Disaster Helpline : 1070</li>
+</ul>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
